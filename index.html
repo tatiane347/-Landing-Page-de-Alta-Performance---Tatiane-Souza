@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tatiane Souza | Desenvolvimento & Estratégia Digital</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); }
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .animate-float { animation: float 6s ease-in-out infinite; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        /* Menu Mobile Estilos */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out, opacity 0.2s ease-in-out;
+        }
+        .menu-open { transform: translateX(0) !important; opacity: 1 !important; pointer-events: auto !important; }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-gray-200 antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-[100] glass border-b border-white/10 px-4 md:px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl md:text-2xl font-extrabold tracking-tighter text-white">
+                TATIANE<span class="text-blue-500">SOUZA.</span>DEV
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#solucoes" class="hover:text-blue-400 transition">Soluções</a>
+                <a href="#sobre" class="hover:text-blue-400 transition">Sobre</a>
+                <a href="#faq" class="hover:text-blue-400 transition">Dúvidas</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/5511910526709?text=Olá%20Tatiane,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20um%20orçamento%20para%20meu%20projeto." class="hidden sm:block bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-bold transition shadow-lg shadow-blue-500/20">
+                    ORÇAMENTO
+                </a>
+                
+                <!-- Hamburguer Button -->
+                <button id="menu-btn" class="md:hidden text-white focus:outline-none p-2" aria-label="Abrir Menu">
+                    <svg id="menu-icon" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 z-[90] glass flex flex-col items-center justify-center space-y-8 opacity-0 pointer-events-none translate-x-full md:hidden">
+        <a href="#solucoes" class="text-2xl font-bold text-white hover:text-blue-500 transition mobile-link">Soluções</a>
+        <a href="#sobre" class="text-2xl font-bold text-white hover:text-blue-500 transition mobile-link">Sobre</a>
+        <a href="#faq" class="text-2xl font-bold text-white hover:text-blue-500 transition mobile-link">Dúvidas</a>
+        <a href="https://wa.me/5511910526709?text=Olá%20Tatiane,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20um%20orçamento%20para%20meu%20projeto." class="bg-blue-600 text-white px-8 py-3 rounded-full text-lg font-bold">ORÇAMENTO</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 md:pt-48 pb-16 md:pb-20 px-6 overflow-hidden">
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-full max-w-[600px] h-[600px] bg-blue-600/20 rounded-full blur-[120px] -z-10"></div>
+        
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="inline-block px-4 py-1.5 mb-6 text-[10px] md:text-xs font-bold tracking-[0.2em] text-blue-400 border border-blue-400/30 rounded-full uppercase">
+                🚀 Landing Pages de Alta Performance
+            </span>
+            <h1 class="text-3xl sm:text-4xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                Venda mais com uma estrutura <br class="hidden md:block">
+                <span class="gradient-text">Focada em Conversão</span>
+            </h1>
+            <p class="text-base md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed px-4">
+                Eu ajudo empresas e profissionais liberais a escalarem seus resultados através de sites ultra-velozes e design estratégico.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 px-4">
+                <a href="https://wa.me/5511910526709?text=Olá%20Tatiane,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20iniciar%20meu%20projeto%20de%20Landing%20Page." class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-xl shadow-xl shadow-blue-600/30 transition-all transform hover:-translate-y-1 text-center">
+                    QUERO MEU SITE AGORA
+                </a>
+                <a href="#solucoes" class="bg-white/5 hover:bg-white/10 text-white font-bold py-4 px-10 rounded-xl border border-white/10 transition text-center">
+                    VER SOLUÇÕES
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Diferenciais -->
+    <section id="solucoes" class="py-16 md:py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">Por que escolher o meu trabalho?</h2>
+                <div class="h-1 w-20 bg-blue-600 mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-blue-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-blue-600/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition">
+                        <svg class="w-8 h-8 text-blue-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Velocidade Máxima</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm md:text-base">Otimização técnica para carregamento instantâneo. Google adora e seus clientes também.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-blue-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-purple-600/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-600 transition">
+                        <svg class="w-8 h-8 text-purple-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Foco em Mobile</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm md:text-base">Layouts adaptáveis para tablets e celulares, garantindo que ninguém desista da compra.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-8 rounded-3xl bg-white/5 border border-white/10 hover:border-blue-500/50 transition-all group">
+                    <div class="w-14 h-14 bg-green-600/20 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-600 transition">
+                        <svg class="w-8 h-8 text-green-400 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-4">Copy Estratégica</h3>
+                    <p class="text-gray-400 leading-relaxed text-sm md:text-base">Textos persuasivos desenhados para guiar o usuário até o botão de WhatsApp ou compra.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-16 md:py-20 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="relative order-2 md:order-1 px-4">
+                <div class="w-full aspect-square bg-blue-600/20 rounded-3xl overflow-hidden border border-white/10 relative">
+                    <!-- Foto de Tatiane Souza -->
+                    <img src="tati.jpg" alt="Tatiane Souza" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-4 -right-2 md:-bottom-6 md:-right-6 p-4 md:p-6 bg-blue-600 rounded-2xl shadow-2xl animate-float">
+                    <p class="text-2xl md:text-3xl font-bold text-white">50+</p>
+                    <p class="text-[10px] md:text-xs font-medium text-white/80">Projetos Entregues</p>
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6">Sou Tatiane Souza, sua parceira de crescimento digital</h2>
+                <p class="text-gray-400 mb-6 leading-relaxed text-sm md:text-base">
+                    Minha missão é transformar o código em lucro para o seu negócio. Não construo apenas "sites bonitos", desenvolvo ferramentas de vendas que trabalham para você 24 horas por dia.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center text-gray-300 text-sm md:text-base">
+                        <span class="w-6 h-6 bg-blue-600/20 rounded-full flex items-center justify-center mr-3 flex-shrink-0">✓</span>
+                        Especialista em UI/UX Design
+                    </li>
+                    <li class="flex items-center text-gray-300 text-sm md:text-base">
+                        <span class="w-6 h-6 bg-blue-600/20 rounded-full flex items-center justify-center mr-3 flex-shrink-0">✓</span>
+                        Desenvolvedora Web Moderna
+                    </li>
+                    <li class="flex items-center text-gray-300 text-sm md:text-base">
+                        <span class="w-6 h-6 bg-blue-600/20 rounded-full flex items-center justify-center mr-3 flex-shrink-0">✓</span>
+                        Foco em Retorno sobre Investimento
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 md:py-20 px-6">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-white text-center mb-12">Dúvidas Frequentes</h2>
+            <div class="space-y-4">
+                <details class="group bg-white/5 p-5 md:p-6 rounded-2xl border border-white/10 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-white text-sm md:text-base">
+                        Quanto tempo demora para meu site ficar pronto?
+                        <span class="transition group-open:rotate-180">▼</span>
+                    </summary>
+                    <p class="mt-4 text-gray-400 text-sm md:text-base">Em média, uma Landing Page estratégica é entregue entre 5 a 10 dias úteis após o envio das informações.</p>
+                </details>
+
+                <details class="group bg-white/5 p-5 md:p-6 rounded-2xl border border-white/10 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-white text-sm md:text-base">
+                        Preciso pagar mensalidade?
+                        <span class="transition group-open:rotate-180">▼</span>
+                    </summary>
+                    <p class="mt-4 text-gray-400 text-sm md:text-base">Não! Você paga apenas pelo desenvolvimento. O único custo recorrente será sua hospedagem e domínio (que são pagos anualmente).</p>
+                </details>
+
+                <details class="group bg-white/5 p-5 md:p-6 rounded-2xl border border-white/10 cursor-pointer">
+                    <summary class="flex justify-between items-center font-bold text-white text-sm md:text-base">
+                        Vocês fazem a arte e o texto?
+                        <span class="transition group-open:rotate-180">▼</span>
+                    </summary>
+                    <p class="mt-4 text-gray-400 text-sm md:text-base">Sim! Eu cuido de todo o design e estruturo os textos com base nas melhores práticas de copywriting para vendas.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-16 md:py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto glass p-8 md:p-12 rounded-[2rem] md:rounded-[3rem] border border-white/10">
+            <h2 class="text-2xl md:text-5xl font-bold text-white mb-6">Pronto para o próximo nível?</h2>
+            <p class="text-gray-400 mb-10 text-base md:text-lg">Pare de perder leads para concorrentes com sites mais rápidos. Vamos construir sua presença hoje.</p>
+            <a href="https://wa.me/5511910526709?text=Olá%20Tatiane,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20informações%20sobre%20desenvolvimento%20de%20Landing%20Pages%20e%20parcerias." class="inline-block bg-green-500 hover:bg-green-600 text-white font-black py-4 md:py-5 px-8 md:px-12 rounded-2xl text-lg md:text-xl shadow-2xl shadow-green-500/20 transition-all transform hover:scale-105">
+                FALAR COMIGO NO WHATSAPP
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-white font-bold opacity-60">
+                TATIANE SOUZA © 2026
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-gray-400">
+                <a href="https://www.facebook.com/share/1HZn8GD7zy/" target="_blank" class="hover:text-blue-400 transition" title="Facebook">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/tatianesouza.assessoria?igsh=MWRwbjUxYnE1MWI4aQ==" target="_blank" class="hover:text-pink-400 transition" title="Instagram">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/tatiane-nascimento-68b0622bb" target="_blank" class="hover:text-blue-500 transition" title="LinkedIn">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <a href="https://github.com/tatiane347" target="_blank" class="hover:text-white transition" title="GitHub">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511910526709?text=Olá%20Tatiane,%20vim%20pelo%20seu%20site%20e%20gostaria%20de%20informações%20sobre%20desenvolvimento%20de%20Landing%20Pages%20e%20parcerias." class="fixed bottom-6 right-6 md:bottom-8 md:right-8 bg-green-500 hover:bg-green-600 p-3 md:p-4 rounded-full shadow-2xl z-50 transition-all transform hover:scale-110">
+        <svg class="w-7 h-7 md:w-8 md:h-8 text-white fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.588-5.946 0-6.556 5.332-11.888 11.888-11.888 3.176 0 6.161 1.237 8.404 3.48s3.484 5.229 3.484 8.408c0 6.556-5.332 11.888-11.888 11.888-2.003 0-3.963-.51-5.703-1.477l-6.284 1.702zm6.224-3.666l.303.18c1.393.83 3.001 1.27 4.657 1.27 4.931 0 8.941-4.01 8.941-8.941 0-2.39-.93-4.636-2.618-6.324s-3.935-2.618-6.324-2.618c-4.931 0-8.941 4.01-8.941 8.941 0 1.696.476 3.351 1.376 4.801l.197.318-1.01 3.69 3.779-.987z"></path>
+        </svg>
+    </a>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('menu-open');
+            // Altera o ícone de hambúrguer para X
+            if (mobileMenu.classList.contains('menu-open')) {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>';
+            } else {
+                menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>';
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        // Fecha o menu ao clicar em qualquer link
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+
+</body>
+</html>
+
